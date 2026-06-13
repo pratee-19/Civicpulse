@@ -1,0 +1,173 @@
+/* ===== Reset & Base ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    background: #f5f7fb;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: #111827;
+}
+
+/* ===== Sidebar (Modern Glass Style) ===== */
+.sidebar {
+    width: 240px;
+    background: #111827;
+    color: #fff;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 4px 0 20px rgba(0,0,0,0.05);
+}
+
+.sidebar h2 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.sidebar p {
+    font-size: 0.85rem;
+    color: #9ca3af;
+    margin-bottom: 25px;
+}
+
+/* Sidebar links */
+.sidebar a {
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    color: #e5e7eb;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+.sidebar a:hover {
+    background: #1f2937;
+    color: #fff;
+    transform: translateX(4px);
+}
+
+/* ===== Main Content ===== */
+.main-content {
+    flex: 1;
+    padding: 40px;
+}
+
+.main-content h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #111827;
+}
+
+/* ===== Modules (Cards instead of blocks) ===== */
+.modules {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.modules a {
+    flex: 1;
+    padding: 22px;
+    background: #ffffff;
+    border-radius: 16px;
+    text-decoration: none;
+    color: #111827;
+    font-weight: 600;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    transition: all 0.3s ease;
+    border: 1px solid #eef1f5;
+}
+
+.modules a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+/* ===== Table (Clean Data Table UI) ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+table th, table td {
+    padding: 14px 16px;
+    text-align: left;
+}
+
+table th {
+    background: #f9fafb;
+    color: #374151;
+    font-weight: 600;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+table td {
+    border-bottom: 1px solid #f1f5f9;
+}
+
+/* zebra rows */
+table tr:nth-child(even) {
+    background: #fcfdff;
+}
+
+/* hover */
+table tr:hover {
+    background: #f1f5ff;
+}
+
+/* ===== Buttons (IMPORTANT FIX for your issue) ===== */
+.btn-main {
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+.btn-main:hover {
+    background: #1e40af;
+    transform: translateY(-1px);
+}
+
+/* secondary */
+.btn-secondary-custom {
+    background: #111827;
+    color: #fff;
+    border-radius: 10px;
+}
+
+.btn-secondary-custom:hover {
+    background: #000;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+    .main-content {
+        padding: 25px;
+    }
+
+    .modules {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 200px;
+    }
+}
