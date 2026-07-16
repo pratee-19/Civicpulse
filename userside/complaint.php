@@ -76,7 +76,7 @@ if($issue_type_id === "others"){
 
         if($stmt->execute()){
             $success = "Complaint submitted successfully!";
-            exec("py \"D:\\MIST\\xampp\\htdocs\\Civicpulse\\process_complaints.py\"");
+            exec("py \"D:\\WORK\\htdocs\\Civicpulse\\process_complaints.py\"");
         } else {
             $error = "Something went wrong.";
         }

@@ -20,7 +20,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if ($result->num_rows === 1) {
             $user = $result->fetch_assoc();
 
-            if ($user['status'] !== 'active') {
+            if ($user['status'] !== 'Active') {
                 $error = "Account not active. Please verify OTP.";
             } elseif (password_verify($password, $user['password'])) {
                 // Correct session variable
